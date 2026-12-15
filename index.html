@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Моё портфолио</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 20px;
+      background-color: #1a1a1a;
+      color: #ffffff;
+      font-family: sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 30px;
+    }
+    h1 {
+      margin: 10px 0 0;
+      font-size: 24px;
+    }
+    .pdf-container {
+      width: 100%;
+      max-width: 1000px;
+      height: 85vh;
+      border: none;
+      border-radius: 8px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+    }
+    a {
+      color: #4da6ff;
+    }
+  </style>
+</head>
+<body>
+  <h1>Портфолио</h1>
+
+  <!-- Замените portfolio.pdf на точное имя вашего файла -->
+  <iframe class="pdf-container" src="portfolio.pdf"></iframe>
+  <p>Если документ не отображается, <a href="portfolio.pdf" target="_blank">откройте PDF в новой вкладке</a>.</p>
+
+  <!-- Если файлов несколько, скопируйте блок ниже для каждого следующего PDF -->
+  <!-- <iframe class="pdf-container" src="project2.pdf"></iframe> -->
+</body>
+</html>
